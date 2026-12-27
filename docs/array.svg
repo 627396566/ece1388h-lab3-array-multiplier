@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="684" viewBox="0 0 1120 684" role="img" aria-labelledby="title desc">
+  <title id="title">Unsigned four by four multiplier array</title>
+  <desc id="desc">Each column carries one bit weight. Four partial product rows enter three carry-save rows. Sums move down and carries move left. A final half adder and two full adders resolve P4 through P7.</desc>
+  <rect width="1120" height="684" rx="18" fill="#f6f9fc"/>
+  <g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="15" y="15" width="1090" height="654" rx="13" fill="#ffffff" stroke="#bed0dd" stroke-width="1.5"/>
+    <text x="39" y="57" font-size="24" fill="#132f45" font-weight="700" text-anchor="start">Partial products</text>
+    <text x="258" y="56" font-size="20" fill="#466479" font-weight="400" text-anchor="start">pij = X[i] AND Y[j]</text>
+    <rect x="539" y="34" width="43" height="30" rx="6" fill="#e0f6ee" stroke="none" stroke-width="1.5"/>
+    <text x="560" y="56" font-size="18" fill="#007565" font-weight="700" text-anchor="middle">HA</text>
+    <text x="592" y="56" font-size="18" fill="#132f45" font-weight="400" text-anchor="start">Half adder</text>
+    <rect x="711" y="34" width="43" height="30" rx="6" fill="#eaf2ff" stroke="none" stroke-width="1.5"/>
+    <text x="732" y="56" font-size="18" fill="#205bb2" font-weight="700" text-anchor="middle">FA</text>
+    <text x="764" y="56" font-size="18" fill="#132f45" font-weight="400" text-anchor="start">Full adder</text>
+    <path d="M965 49H918" stroke="#ae4c10" stroke-width="3" fill="none"/>
+    <path d="M918 49l11 -5v10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+    <text x="977" y="56" font-size="18" fill="#ae4c10" font-weight="700" text-anchor="start">Carry</text>
+    <path d="M37 82H1083" stroke="#bed0dd" stroke-width="1.5" fill="none"/>
+    <rect x="982" y="606" width="82" height="40" rx="7" fill="#132f45" stroke="none" stroke-width="1.5"/>
+    <text x="1023" y="633" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">P[0]</text>
+    <rect x="863" y="606" width="82" height="40" rx="7" fill="#132f45" stroke="none" stroke-width="1.5"/>
+    <text x="904" y="633" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">P[1]</text>
+    <rect x="744" y="606" width="82" height="40" rx="7" fill="#132f45" stroke="none" stroke-width="1.5"/>
+    <text x="785" y="633" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">P[2]</text>
+    <rect x="625" y="606" width="82" height="40" rx="7" fill="#132f45" stroke="none" stroke-width="1.5"/>
+    <text x="666" y="633" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">P[3]</text>
+    <rect x="506" y="606" width="82" height="40" rx="7" fill="#132f45" stroke="none" stroke-width="1.5"/>
+    <text x="547" y="633" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">P[4]</text>
+    <rect x="387" y="606" width="82" height="40" rx="7" fill="#132f45" stroke="none" stroke-width="1.5"/>
+    <text x="428" y="633" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">P[5]</text>
+    <rect x="268" y="606" width="82" height="40" rx="7" fill="#132f45" stroke="none" stroke-width="1.5"/>
+    <text x="309" y="633" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">P[6]</text>
+    <rect x="149" y="606" width="82" height="40" rx="7" fill="#132f45" stroke="none" stroke-width="1.5"/>
+    <text x="190" y="633" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">P[7]</text>
+    <path d="M1023 141V603" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M1023 606l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="998" y="107" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="1023" y="130" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p00</text>
+    <path d="M876 141V169" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M876 172l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="851" y="107" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="876" y="130" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p01</text>
+    <path d="M932 141V169" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M932 172l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="907" y="107" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="932" y="130" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p10</text>
+    <path d="M757 141V169" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M757 172l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="732" y="107" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="757" y="130" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p02</text>
+    <path d="M813 141V169" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M813 172l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="788" y="107" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="813" y="130" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p11</text>
+    <path d="M638 141V169" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M638 172l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="613" y="107" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="638" y="130" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p03</text>
+    <path d="M694 141V169" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M694 172l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="669" y="107" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="694" y="130" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p12</text>
+    <path d="M547 141V285" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M547 288l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="522" y="107" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="547" y="130" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p13</text>
+    <text x="42" y="190" font-size="17" fill="#466479" font-weight="700" text-anchor="start">ROW 1</text>
+    <text x="42" y="214" font-size="17" fill="#466479" font-weight="400" text-anchor="start">Carry-save</text>
+    <rect x="861" y="172" width="86" height="44" rx="9" fill="#e0f6ee" stroke="#007565" stroke-width="2"/>
+    <text x="904" y="201" font-size="20" fill="#007565" font-weight="700" text-anchor="middle">HA</text>
+    <path d="M904 216V603" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M904 606l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M879 216v9H814V285" stroke="#ae4c10" stroke-width="2.8" fill="none"/>
+    <path d="M814 288l-5 -11h10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+    <rect x="742" y="172" width="86" height="44" rx="9" fill="#e0f6ee" stroke="#007565" stroke-width="2"/>
+    <text x="785" y="201" font-size="20" fill="#007565" font-weight="700" text-anchor="middle">HA</text>
+    <path d="M785 216V285" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M785 288l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M760 216v9H695V285" stroke="#ae4c10" stroke-width="2.8" fill="none"/>
+    <path d="M695 288l-5 -11h10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+    <rect x="623" y="172" width="86" height="44" rx="9" fill="#e0f6ee" stroke="#007565" stroke-width="2"/>
+    <text x="666" y="201" font-size="20" fill="#007565" font-weight="700" text-anchor="middle">HA</text>
+    <path d="M666 216V285" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M666 288l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M641 216v9H576V285" stroke="#ae4c10" stroke-width="2.8" fill="none"/>
+    <path d="M576 288l-5 -11h10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+    <text x="42" y="306" font-size="17" fill="#466479" font-weight="700" text-anchor="start">ROW 2</text>
+    <text x="42" y="330" font-size="17" fill="#466479" font-weight="400" text-anchor="start">Carry-save</text>
+    <rect x="742" y="288" width="86" height="44" rx="9" fill="#eaf2ff" stroke="#205bb2" stroke-width="2"/>
+    <text x="785" y="317" font-size="20" fill="#205bb2" font-weight="700" text-anchor="middle">FA</text>
+    <path d="M785 332V603" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M785 606l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M760 332v9H695V401" stroke="#ae4c10" stroke-width="2.8" fill="none"/>
+    <path d="M695 404l-5 -11h10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+    <path d="M751 269V285" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M751 288l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="726" y="235" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="751" y="258" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p20</text>
+    <rect x="623" y="288" width="86" height="44" rx="9" fill="#eaf2ff" stroke="#205bb2" stroke-width="2"/>
+    <text x="666" y="317" font-size="20" fill="#205bb2" font-weight="700" text-anchor="middle">FA</text>
+    <path d="M666 332V401" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M666 404l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M641 332v9H576V401" stroke="#ae4c10" stroke-width="2.8" fill="none"/>
+    <path d="M576 404l-5 -11h10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+    <path d="M632 269V285" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M632 288l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="607" y="235" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="632" y="258" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p21</text>
+    <rect x="504" y="288" width="86" height="44" rx="9" fill="#eaf2ff" stroke="#205bb2" stroke-width="2"/>
+    <text x="547" y="317" font-size="20" fill="#205bb2" font-weight="700" text-anchor="middle">FA</text>
+    <path d="M547 332V401" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M547 404l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M522 332v9H457V401" stroke="#ae4c10" stroke-width="2.8" fill="none"/>
+    <path d="M457 404l-5 -11h10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+    <path d="M513 269V285" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M513 288l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="488" y="235" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="513" y="258" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p22</text>
+    <path d="M428 266V401" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M428 404l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="403" y="232" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="428" y="255" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p23</text>
+    <text x="42" y="422" font-size="17" fill="#466479" font-weight="700" text-anchor="start">ROW 3</text>
+    <text x="42" y="446" font-size="17" fill="#466479" font-weight="400" text-anchor="start">Carry-save</text>
+    <rect x="623" y="404" width="86" height="44" rx="9" fill="#eaf2ff" stroke="#205bb2" stroke-width="2"/>
+    <text x="666" y="433" font-size="20" fill="#205bb2" font-weight="700" text-anchor="middle">FA</text>
+    <path d="M666 448V603" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M666 606l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M641 448v9H576V517" stroke="#ae4c10" stroke-width="2.8" fill="none"/>
+    <path d="M576 520l-5 -11h10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+    <path d="M632 385V401" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M632 404l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="607" y="351" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="632" y="374" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p30</text>
+    <rect x="504" y="404" width="86" height="44" rx="9" fill="#eaf2ff" stroke="#205bb2" stroke-width="2"/>
+    <text x="547" y="433" font-size="20" fill="#205bb2" font-weight="700" text-anchor="middle">FA</text>
+    <path d="M547 448V517" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M547 520l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M522 448v9H457V517" stroke="#ae4c10" stroke-width="2.8" fill="none"/>
+    <path d="M457 520l-5 -11h10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+    <path d="M513 385V401" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M513 404l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="488" y="351" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="513" y="374" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p31</text>
+    <rect x="385" y="404" width="86" height="44" rx="9" fill="#eaf2ff" stroke="#205bb2" stroke-width="2"/>
+    <text x="428" y="433" font-size="20" fill="#205bb2" font-weight="700" text-anchor="middle">FA</text>
+    <path d="M428 448V517" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M428 520l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M403 448v9H338V517" stroke="#ae4c10" stroke-width="2.8" fill="none"/>
+    <path d="M338 520l-5 -11h10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+    <path d="M394 385V401" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M394 404l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="369" y="351" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="394" y="374" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p32</text>
+    <path d="M309 382V517" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M309 520l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <rect x="284" y="348" width="50" height="34" rx="6" fill="#f6f9fc" stroke="#bed0dd" stroke-width="1.25"/>
+    <text x="309" y="371" font-size="18" fill="#132f45" font-weight="700" text-anchor="middle">p33</text>
+    <text x="42" y="538" font-size="17" fill="#466479" font-weight="700" text-anchor="start">FINAL</text>
+    <text x="42" y="562" font-size="17" fill="#466479" font-weight="400" text-anchor="start">Ripple</text>
+    <rect x="504" y="520" width="86" height="44" rx="9" fill="#e0f6ee" stroke="#007565" stroke-width="2"/>
+    <text x="547" y="549" font-size="20" fill="#007565" font-weight="700" text-anchor="middle">HA</text>
+    <path d="M547 564V603" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M547 606l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M504 542H474" stroke="#ae4c10" stroke-width="2.8" fill="none"/>
+    <path d="M471 542l11 -5v10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+    <rect x="385" y="520" width="86" height="44" rx="9" fill="#eaf2ff" stroke="#205bb2" stroke-width="2"/>
+    <text x="428" y="549" font-size="20" fill="#205bb2" font-weight="700" text-anchor="middle">FA</text>
+    <path d="M428 564V603" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M428 606l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M385 542H355" stroke="#ae4c10" stroke-width="2.8" fill="none"/>
+    <path d="M352 542l11 -5v10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+    <rect x="266" y="520" width="86" height="44" rx="9" fill="#eaf2ff" stroke="#205bb2" stroke-width="2"/>
+    <text x="309" y="549" font-size="20" fill="#205bb2" font-weight="700" text-anchor="middle">FA</text>
+    <path d="M309 564V603" stroke="#132f45" stroke-width="2.6" fill="none"/>
+    <path d="M309 606l-5 -11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M266 542H190V603" stroke="#ae4c10" stroke-width="2.8" fill="none"/>
+    <path d="M190 606l-5 -11h10Z" stroke="#ae4c10" stroke-width="1" fill="#ae4c10"/>
+  </g>
+</svg>

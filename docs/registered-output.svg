@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="title desc">
+  <title id="title">One-cycle registered latency</title>
+  <desc id="desc">At the first rising edge the input registers capture 13 and 11. At the second edge the output is 143 while the inputs capture 15 and 15. At the third edge the output becomes 225.</desc>
+  <rect width="1120" height="340" rx="18" fill="#f6f9fc"/>
+  <g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="15" y="15" width="1090" height="310" rx="13" fill="#ffffff" stroke="#bed0dd" stroke-width="1.5"/>
+    <text x="42" y="57" font-size="19" fill="#132f45" font-weight="700" text-anchor="start">Rising edge</text>
+    <text x="286" y="57" font-size="20" fill="#466479" font-weight="700" text-anchor="middle">1</text>
+    <path d="M286 70V299" stroke="#bed0dd" stroke-width="1.8" fill="none"/>
+    <text x="533" y="57" font-size="20" fill="#466479" font-weight="700" text-anchor="middle">2</text>
+    <path d="M533 70V299" stroke="#bed0dd" stroke-width="1.8" fill="none"/>
+    <text x="780" y="57" font-size="20" fill="#466479" font-weight="700" text-anchor="middle">3</text>
+    <path d="M780 70V299" stroke="#bed0dd" stroke-width="1.8" fill="none"/>
+    <text x="1027" y="57" font-size="20" fill="#466479" font-weight="700" text-anchor="middle">4</text>
+    <path d="M1027 70V299" stroke="#bed0dd" stroke-width="1.8" fill="none"/>
+    <text x="42" y="108" font-size="21" fill="#132f45" font-weight="700" text-anchor="start">clk</text>
+    <text x="42" y="193" font-size="21" fill="#132f45" font-weight="700" text-anchor="start">i_X, i_Y</text>
+    <text x="42" y="276" font-size="21" fill="#132f45" font-weight="700" text-anchor="start">o_P</text>
+    <path d="M162 118H286V86h123.5v32h123.5V86h123.5v32h123.5V86h123.5v32h123.5V86h48" stroke="#132f45" stroke-width="3" fill="none"/>
+    <path d="M286 101l-5 11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M533 101l-5 11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M780 101l-5 11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M1027 101l-5 11h10Z" stroke="#132f45" stroke-width="1" fill="#132f45"/>
+    <path d="M162.5 186l13 -26H396.5l13 26 -13 26H175.5Z" stroke="#007565" stroke-width="2.1" fill="#e0f6ee"/>
+    <text x="286" y="193" font-size="21" fill="#007565" font-weight="700" text-anchor="middle">13, 11</text>
+    <path d="M409.5 186l13 -26H643.5l13 26 -13 26H422.5Z" stroke="#205bb2" stroke-width="2.1" fill="#eaf2ff"/>
+    <text x="533" y="193" font-size="21" fill="#205bb2" font-weight="700" text-anchor="middle">15, 15</text>
+    <path d="M656.5 186l13 -26H1062l13 26 -13 26H669.5Z" stroke="#466479" stroke-width="2.1" fill="#f6f9fc"/>
+    <text x="865.75" y="193" font-size="21" fill="#466479" font-weight="700" text-anchor="middle">0, 0</text>
+    <path d="M162.5 269l13 -26H520l13 26 -13 26H175.5Z" stroke="#466479" stroke-width="2.1" fill="#f6f9fc"/>
+    <text x="347.75" y="276" font-size="21" fill="#466479" font-weight="700" text-anchor="middle">0</text>
+    <path d="M533 269l13 -26H767l13 26 -13 26H546Z" stroke="#007565" stroke-width="2.1" fill="#e0f6ee"/>
+    <text x="656.5" y="276" font-size="21" fill="#007565" font-weight="700" text-anchor="middle">143</text>
+    <path d="M780 269l13 -26H1014l13 26 -13 26H793Z" stroke="#205bb2" stroke-width="2.1" fill="#eaf2ff"/>
+    <text x="903.5" y="276" font-size="21" fill="#205bb2" font-weight="700" text-anchor="middle">225</text>
+    <path d="M1027 269l13 -26H1062l13 26 -13 26H1040Z" stroke="#466479" stroke-width="2.1" fill="#f6f9fc"/>
+    <text x="1051" y="276" font-size="21" fill="#466479" font-weight="700" text-anchor="middle">0</text>
+  </g>
+</svg>
